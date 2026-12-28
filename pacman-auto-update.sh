@@ -4,7 +4,7 @@
 # Simple script to update automatically pacman packages at a fixed time with logging, cache cleanup, and kernel reboot
 
 # Timing, Log & Cache Settings
-TARGET_TIME="03:00"                             # Gewünschte Uhrzeit im 24h-Format (HH:MM)
+TARGET_TIME="20:00"                             # Gewünschte Uhrzeit im 24h-Format (HH:MM)
 CHECK_COOLDOWN=30                               # Sekunden - Prüfintervall für die Uhrzeit
 LOG_FILE="/var/log/pacman-auto-update.log"      # Pfad zur Log-Datei
 MAX_LOG_LINES=1000                              # Maximale Zeilenanzahl in der Log-Datei
