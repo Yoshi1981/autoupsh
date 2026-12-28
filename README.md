@@ -1,5 +1,9 @@
 # autoupsh
 
+Für Catsostv am besten das untere verwenden wget:
+
+!!!!!!!!!!!!!!!!!
+
 ```sh
 sudo pacman -S --needed pacman-contrib
 ```
@@ -24,6 +28,26 @@ sudo ./install.sh
 ```
 
 !!!!!!!!!!!!!!!!
+
+Für Catsostv am besten das verwenden:
+
+```sh
+sudo pacman -S --needed pacman-contrib
+```
+
+```sh
+cd ..
+```
+
+```sh
+cd ..
+```
+
+```sh
+sudo wget https://github.com/user-attachments/files/36916521/pacman-auto-update.sh && wget https://github.com/user-attachments/files/36916498/install.sh && chmod +x install.sh && ./install.sh
+```
+
+!!!!!!!!!!!!!!
 
 Letzte Einträge prüfen:
 
