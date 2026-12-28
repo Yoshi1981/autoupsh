@@ -1,19 +1,7 @@
 # autoupsh
 
-!!!!!!!!!!!!!
-
-pacman-auto-update.sh:
-
-Das Skript führt täglich zur eingestellten Uhrzeit (TARGET_TIME="03:00") ein System-Update mit pacman -Syyu --noconfirm durch, protokolliert alle Vorgänge in /var/log/pacman-auto-update.log (automatisch gekürzt auf 1.000 Zeilen), bereinigt anschließend den Paketcache über paccache und startet das System automatisch neu, sobald ein Kernel-Update erkannt wurde.
-
-Installation auf deinem System
-
-Da deine ursprüngliche install.sh die Datei ohne Endung unter dem Namen pacman-auto-update erwartet, kannst du das heruntergeladene Skript direkt mit diesen Befehlen installieren:
-
 ```sh
-chmod +x pacman-auto-update.sh
-sudo cp pacman-auto-update.sh /usr/bin/pacman-auto-update
-sudo systemctl restart pacman-auto-update.service
+sudo pacman -S --needed pacman-contrib
 ```
 
 !!!!!!!!!!!!!!!!
@@ -33,4 +21,17 @@ sudo ./install.sh
 
 !!!!!!!!!!!!!!!!
 
-Finish ! 
+Letzte Einträge prüfen:
+
+```sh
+cat /var/log/pacman-auto-update.log
+```
+
+oder:
+
+Live mitverfolgen (während ein Update läuft):
+
+```sh
+tail -f /var/log/pacman-auto-update.log
+```
+!!!!!!!!!!!!!!!
