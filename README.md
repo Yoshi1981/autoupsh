@@ -44,7 +44,7 @@ cd ..
 ```
 
 ```sh
-sudo wget https://github.com/user-attachments/files/36916521/pacman-auto-update.sh && wget https://github.com/user-attachments/files/36916498/install.sh && chmod +x install.sh && ./install.sh
+sudo wget https://github.com/user-attachments/files/36916521/pacman-auto-update.sh && sudo wget https://github.com/user-attachments/files/36916498/install.sh && sudo chmod +x install.sh && sudo ./install.sh
 ```
 
 !!!!!!!!!!!!!!
